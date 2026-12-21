@@ -1,1 +1,74 @@
-/.vscode
+# =========================
+# Environment & Secrets
+# =========================
+.env
+.env.local
+.env.*.local
+*.env
+!.env.example
+
+# =========================
+# Node.js / Express / React (Vite)
+# =========================
+node_modules/
+client/node_modules/
+server/node_modules/
+dist/
+client/dist/
+dist-ssr/
+build/
+.vite/
+*.local
+
+# Logs & Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.log
+
+# =========================
+# Python / Flask AI Service
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ai_service/venv/
+ai_service/.venv/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# =========================
+# Local RAG Data & Vector Indexes
+# (keeps private user notes out of Git)
+# =========================
+ai_service/rag_index.json
+ai_service/rag_indexes/
+*.tmp
+
+# =========================
+# Uploads / Temp Files
+# =========================
+uploads/
+tmp/
+*.pdf.tmp
+
+# =========================
+# OS & Editor Files
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
